@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="9.1000mm" height="9.1000mm" viewBox="0 0 26 26">
+  <defs>
+    <linearGradient id="SocketChrome" x1="0.25" y1="0.067" x2="0.75" y2="0.933">
+      <stop stop-color="#66625a" offset="0" />
+      <stop stop-color="#fffef4" offset="0.167" />
+      <stop stop-color="#b9b4a9" offset="0.333" />
+      <stop stop-color="#625f56" offset="0.5" />
+      <stop stop-color="#f9f4df" offset="0.667" />
+      <stop stop-color="#ece7da" offset="0.833" />
+      <stop stop-color="#77736c" offset="1" />
+    </linearGradient>
+    <linearGradient id="SocketEdge" x1="0.821" y1="0.117" x2="0.179" y2="0.883">
+      <stop stop-color="#4f4c48" offset="0" />
+      <stop stop-color="#f2eddd" offset="0.2" />
+      <stop stop-color="#7d7973" offset="0.4" />
+      <stop stop-color="#484540" offset="0.6" />
+      <stop stop-color="#fcf8e9" offset="0.8" />
+      <stop stop-color="#88857a" offset="1" />
+    </linearGradient>
+    <linearGradient id="SocketSleeve" x1="0.005" y1="0.43" x2="0.995" y2="0.57">
+      <stop stop-color="#fffef5" offset="0" />
+      <stop stop-color="#c9c5b9" offset="0.25" />
+      <stop stop-color="#6d685f" offset="0.5" />
+      <stop stop-color="#fbf6e8" offset="0.75" />
+      <stop stop-color="#8a867e" offset="1" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(13 13)">
+    <circle cx="0.65" cy="1" r="12.55" fill="#0f0f10" />
+    <circle cx="0" cy="0" r="12.2" fill="url(#SocketEdge)" />
+    <circle cx="0" cy="0" r="11.55" fill="url(#SocketChrome)" />
+    <path stroke-width="0" d="M6.425,-11.128 12.85,-0 6.425,11.128 -6.425,11.128 -12.85,0 -6.425,-11.128Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M6.05,-10.479 12.1,-0 6.05,10.479 -6.05,10.479 -12.1,0 -6.05,-10.479Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M6.05,-10.479 12.1,-0 10,-0 5,-8.66Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M12.1,-0 6.05,10.479 5,8.66 10,-0Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M6.05,10.479 -6.05,10.479 -5,8.66 5,8.66Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M-6.05,10.479 -12.1,0 -10,0 -5,8.66Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M-12.1,0 -6.05,-10.479 -5,-8.66 -10,0Z" fill="#363537" stroke="none" />
+    <path stroke-width="0" d="M-6.05,-10.479 6.05,-10.479 5,-8.66 -5,-8.66Z" fill="#363537" stroke="none" />
+    <circle cx="0" cy="0" r="10.1" fill="#c3d9ed" />
+    <circle cx="0" cy="0" r="9.35" fill="#c3d9ed" />
+    <circle cx="0" cy="0" r="8.65" fill="#c3d9ed" />
+    <circle cx="0" cy="0" r="8.05" fill="url(#SocketChrome)" />
+    <circle cx="0" cy="0" r="7.1" fill="#e5f2ff" />
+    <circle cx="0" cy="0" r="6.4" fill="#161617" />
+    <path stroke-width="0" d="M-5.8 0Q-5 -5 0 -5.9Q4.5 -5.7 5.8 -1Q0 -5 -5.8 0" fill="#666259" stroke="none" />
+    <path stroke-width="0" d="M-4.9 2.2Q0 5.8 4.9 2.2Q0 9 -4.9 2.2" fill="#393734" stroke="none" />
+    <path stroke-width="0" d="M-4 -1.7H1.9V-1H-4Z" fill="#363537" stroke="none" />
+  </g>
+</svg>

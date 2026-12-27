@@ -1,0 +1,20 @@
+{
+  "slug": "Korgy",
+  "name": "Korgy",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Korgy",
+  "author": "Levi Kendall",
+  "modules": [
+    {
+      "slug": "MS20",
+      "name": "Model 20",
+      "description": "Monophonic analog synth model with two oscillators, HP and LP filters, patch bay and external signal processor.",
+      "tags": [
+        "Synth voice",
+        "Hardware clone",
+        "Filter"
+      ]
+    }
+  ]
+}
