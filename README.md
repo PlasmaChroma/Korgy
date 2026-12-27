@@ -4,8 +4,7 @@ Model 20 is an independent, circuit-modelled synthesizer inspired by the
 Korg MS-20 and MS-20M. Korgy is not affiliated with Korg Inc. Korg Inc.
 does not sponsor or endorse this project.
 
-Rack identifies Model 20 as `Korgy/MS20`. Patches saved with `Korg/MS20` or
-`403-Repro/MS20` still require the corresponding original plugin.
+Rack identifies Model 20 as `Korgy/MS20`.
 
 ## Build on Windows
 
